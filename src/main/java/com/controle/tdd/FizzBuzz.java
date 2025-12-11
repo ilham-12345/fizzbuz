@@ -4,7 +4,7 @@ import javax.lang.model.element.NestingKind;
 
 public class FizzBuzz {
 public static String de(int nbre) {
-    if (nbre == 1) return String.valueOf(nbre);
-    return"";
+    if (nbre% 3== 0) return"Fuzz";
+    return String.valueOf(nbre);
 }
 }
