@@ -26,9 +26,9 @@ public class FizzBuzzTest {
         assertThat(result).isEqualTo("2");
     }
     @Test
-    void fizzBuzz_de_3_devrait_retourner_Fuzz(){
+    void fizzBuzz_de_3_devrait_retourner_Fizz(){
         String result=FizzBuzz.de(3);
-        assertThat(result).isEqualTo("Fuzz");
+        assertThat(result).isEqualTo("Fizz");
     }
     @Test
     void fizzBuzz_de_4_devrait_retourner_4(){
@@ -36,9 +36,14 @@ public class FizzBuzzTest {
         assertThat(result).isEqualTo("4");
     }
     @Test
-    void fizzBuzz_de_5_devrait_retourner_Fuzz(){
+    void fizzBuzz_de_5_devrait_retourner_Buzz(){
         String result=FizzBuzz.de(5);
         assertThat(result).isEqualTo("Buzz");
+    }
+    @Test
+    void fizzBuzz_de_15_devrait_retourner_FizzBuzz(){
+        String result=FizzBuzz.de(15);
+        assertThat(result).isEqualTo("FizzBuzz");
     }
     @BeforeEach
     void setUp() {
