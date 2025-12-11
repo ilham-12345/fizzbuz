@@ -1,0 +1,31 @@
+package com.controle.tdd;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+public class FizzBuzzTest {
+     FizzBuzz  fizz;
+     @Test
+ void fizzBuzz_de_1_devrait_retourner_1(){
+
+         Assertions.fail("echec cycle 1");
+ }
+ /* 	FizzBuzz.de(1)  "1"
+        FizzBuzz.de(2)  "2"
+        FizzBuzz.de(3)  "Fizz"
+        FizzBuzz.de(4)  "4"
+         FizzBuzz.de(5)  "Buzz"
+          FizzBuzz.de(15)  "FizzBuzz"
+          On commence par les cas simples (nombre normal), puis divisible par 3,
+          ensuite divisible par 5, puis les deux.
+  */
+    @BeforeEach
+    void setUp() {
+         fizz= new FizzBuzz();
+    }
+
+    @AfterEach
+    void tearDown() {
+         fizz=null;
+    }
+}
