@@ -30,6 +30,11 @@ public class FizzBuzzTest {
         String result=FizzBuzz.de(3);
         assertThat(result).isEqualTo("Fuzz");
     }
+    @Test
+    void fizzBuzz_de_4_devrait_retourner_4(){
+        String result=FizzBuzz.de(4);
+        assertThat(result).isEqualTo("4");
+    }
     @BeforeEach
     void setUp() {
          fizz= new FizzBuzz();
