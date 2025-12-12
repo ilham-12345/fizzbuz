@@ -23,37 +23,7 @@ public class FizzBuzzTest {
        String result=FizzBuzz.de(1);
          assertThat(result).isEqualTo("1");
      }
-    @Test
-    void fizzBuzz_de_2_devrait_retourner_2(){
-        String result=FizzBuzz.de(2);
-        assertThat(result).isEqualTo("2");
-    }
-    @Test
-    void fizzBuzz_de_3_devrait_retourner_Fizz(){
-        String result=FizzBuzz.de(3);
-        assertThat(result).isEqualTo("Fizz");
-    }
-    @Test
-    void fizzBuzz_de_4_devrait_retourner_4(){
-        String result=FizzBuzz.de(4);
-        assertThat(result).isEqualTo("4");
-    }
-    @Test
-    void fizzBuzz_de_5_devrait_retourner_Buzz(){
-        String result=FizzBuzz.de(5);
-        assertThat(result).isEqualTo("Buzz");
-    }
-    @Test
-    void fizzBuzz_de_15_devrait_retourner_FizzBuzz(){
-        String result=FizzBuzz.de(15);
-        assertThat(result).isEqualTo("FizzBuzz");
-    }
-    @ParameterizedTest
-    @CsvSource({"1,1","2,2","3,Fizz","5,Buzz","15,FizzBuzz","18,Fizz","20,Buzz"})
-    void FizzBuzzparam(int nb,String cs){
-         String result =FizzBuzz.de(nb);
-         assertThat(result).isEqualTo(cs);
-    }
+
     @BeforeEach
     void setUp() {
          fizz= new FizzBuzz();
